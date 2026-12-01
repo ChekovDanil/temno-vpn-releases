@@ -65,7 +65,11 @@
     "googlePlay": {
       "published": true,
       "version": "0.2.18",
-      "versionCode": 25
+      "versionCode": 25,
+      "previous": {
+        "version": "0.2.17",
+        "versionCode": 24
+      }
     }
   }
 }
